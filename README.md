@@ -66,6 +66,10 @@ The main loop handles slower tasks such as reading potentiometers, updating the 
 | Wavetable size | 256 samples |
 | Pitch range | C4 to C5 chromatic octave |
 
+## Circuit schematic
+
+![Block Diagram](docs/images/kicad_schematic.png)
+
 ## User Interface
 
 The LCD menu is divided into parameter screens. Two potentiometers adjust the active parameters depending on the selected screen.
